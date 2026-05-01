@@ -3,9 +3,9 @@ This simple piece of software is licensed under this license, which means you ca
  If you want to use it in your project, just give credit to the original author (me) and link back to the original repository. 
 
 Current Functions:
-    Project Compiling
-    Proper Typing (didn't work for like 5 months)
-    Does NOT have a decompiler, but it does read regular files.
+    - Project Compiling
+    - Proper Typing (didn't work for like 5 months)
+    - Does NOT have a decompiler, but it does read regular files.
     
   # Blyat Codebreaker License
 
