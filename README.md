@@ -1,4 +1,4 @@
-Welcome to Blyat Codebreaker!
+Welcome to Batarong Codebreaker!
 This simple piece of software is licensed under this license, which means you can do whatever you want with it, as long as you don't claim that you wrote it and don't sell it.
  If you want to use it in your project, just give credit to the original author (me) and link back to the original repository. 
 
@@ -7,7 +7,7 @@ Current Functions:
     - Proper Typing (didn't work for like 5 months)
     - Does NOT have a decompiler, but it does read regular files.
     
-  # Blyat Codebreaker License
+  # Batarong Codebreaker License
 
 1) You can use, copy, modify, merge, publish, but not and never sell this and/or any part of this software for commercial purposes.
 2) You must give appropriate credit to the original author (me) and link back to the original repository.
